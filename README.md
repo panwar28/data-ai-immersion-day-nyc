@@ -143,8 +143,8 @@ This workshop features **real-world FSI (Financial Services Industry) use cases*
 
 ```powershell
 # Clone the repository
-git clone https://github.com/dhangerkapil/agentic-ai-immersion-day.git
-cd agentic-ai-immersion-day
+git clone https://github.com/dhangerkapil/agentic-ai-immersion.git
+cd agentic-ai-immersion
 
 # Verify Python version
 python --version  # Python 3.10+ required
